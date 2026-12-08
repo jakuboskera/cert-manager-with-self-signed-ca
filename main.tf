@@ -65,7 +65,7 @@ resource "helm_release" "podinfo" {
   repository = "https://stefanprodan.github.io/podinfo"
   chart      = "podinfo"
   namespace  = "default"
-  version    = "6.17.0"
+  version    = "7.0.0"
   atomic     = true
   values = [<<-YAML
 ingress:
